@@ -1,0 +1,7 @@
+[workspace]
+members = ["ostd", "verified_libs/vstd_extra"]
+
+[workspace.dependencies]
+spin = "0.9.8"
+bitflags = "2.6.0"
+vstd = { path = "tools/verus/source/vstd" }
