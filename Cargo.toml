@@ -1,5 +1,5 @@
 [workspace]
-members = ["ostd", "verified_libs/vstd_extra"]
+members = ["ostd", "verified_libs/vstd_extra", "ostd/libs/boot-params"]
 
 [workspace.dependencies]
 spin = "0.9.8"

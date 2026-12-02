@@ -4,3 +4,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: ./.github/actions/verify
+      - name: Verify serial FIFO feature
+        run: cargo dv focus --package ostd --features serial-fifo -- --verify-only-module arch::x86::device::serial

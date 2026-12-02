@@ -4,11 +4,18 @@ version = "0.1.0"
 
 [dependencies]
 spin.workspace = true
-uart_16550 = "0.3.0"
-x86 = "0.52.0"
+bitflags = "2.6.0"
+uart_16550 = "0.4.0"
+# Pin x86 patch release for Verus parser compatibility.
+# x86 = "0.52.0"
+x86 = "=0.52.1"
 
 [features]
 default = []
 cvm_guest = []
 debug_print = []
-legacy_serial = []
+# legacy_serial = []
+# Reuse serial-fifo toggle.
+legacy_serial = ["serial-fifo"]
+serial-fifo = []
+serial_poll = []
