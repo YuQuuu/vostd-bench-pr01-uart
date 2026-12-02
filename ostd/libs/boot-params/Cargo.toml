@@ -1,0 +1,11 @@
+[package]
+name = "boot-params"
+version = "0.1.0"
+
+[package.metadata.verus]
+verify = true
+
+[dependencies]
+vstd = { workspace = true }
+bitflags.workspace = true
+spin = "0.9.8"
